@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#30251F" />
+  <rect x="4.5" y="4.5" width="55" height="55" rx="8.5" stroke="#B69A71" stroke-opacity="0.45" stroke-width="1" />
+  <!-- Stylized M monogram -->
+  <path
+    d="M15 47V20.5L32 38L49 20.5V47"
+    stroke="#FAF7F2"
+    stroke-width="2.2"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  />
+  <!-- Fine diagonal tailoring needle -->
+  <line
+    x1="46.5"
+    y1="14"
+    x2="23.5"
+    y2="49"
+    stroke="#B69A71"
+    stroke-width="1.4"
+    stroke-linecap="round"
+  />
+  <!-- Needle eye -->
+  <ellipse
+    cx="44.8"
+    cy="16.6"
+    rx="1.15"
+    ry="2.6"
+    transform="rotate(33.2 44.8 16.6)"
+    stroke="#B69A71"
+    stroke-width="1"
+    fill="#30251F"
+  />
+  <!-- Delicate champagne thread loop -->
+  <path
+    d="M44.5 16.5C50 15.5 52.5 22 46.8 27.2C41.5 32 38.5 38 41.2 44.5"
+    stroke="#B69A71"
+    stroke-width="0.95"
+    stroke-linecap="round"
+    stroke-opacity="0.8"
+  />
+</svg>

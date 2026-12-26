@@ -1,0 +1,6 @@
+{
+  "name": "Mamos Atelier",
+  "description": "Drabužių taisymo, koregavimo ir individualaus pritaikymo ateljė Vilniuje – Konstitucijos pr. 8A. Kruopštus darbas, dėmesys audiniui ir kiekvienai detalei.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
